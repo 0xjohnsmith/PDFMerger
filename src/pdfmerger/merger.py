@@ -30,8 +30,9 @@ def merge_pdfs(inputs: Iterable[Path], output: Path) -> None:
 
     output.parent.mkdir(parents=True, exist_ok=True)
 
+    # For now we only store an index of the input files. This keeps the
+    # implementation dependency free while still being easy to inspect in tests.
     with output.open("w", encoding="utf-8") as fh:
         fh.write("# Merged PDF placeholder\n")
-        for idx, path in enumerate(files, start=1):
-            fh.write(f"{idx}. {path}\n")
-
+        for index, path in enumerate(files, start=1):
+            fh.write(f"{index}. {path}\n")
