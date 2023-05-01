@@ -9,10 +9,9 @@ The idea is to have a tiny command line utility that can:
 - optionally shuffle pages around in a simple way
 - print a minimal summary of what happened
 
-I am keeping this deliberately simple and dependency‑light. The goal here is
+I am keeping this deliberately simple and dependency-light. The goal here is
 to have something I can quickly throw at random PDF downloads when I just want
 one combined file.
 
 Nothing here assumes heavy workloads or production usage. This is just a
 personal helper.
-
