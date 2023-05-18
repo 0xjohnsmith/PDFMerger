@@ -1,7 +1,7 @@
 import argparse
 from pathlib import Path
 
-from pdfmerger.merger import merge_pdfs
+from pdfmerger.merger import PdfMergeError, merge_pdfs
 
 
 def build_parser() -> argparse.ArgumentParser:
@@ -29,9 +29,11 @@ def main() -> None:
     input_paths = [Path(p) for p in args.inputs]
     output_path = Path(args.output)
 
-    merge_pdfs(input_paths, output_path)
+    try:
+        merge_pdfs(input_paths, output_path)
+    except PdfMergeError as exc:
+        raise SystemExit(str(exc))
 
 
 if __name__ == "__main__":
     main()
-
