@@ -5,6 +5,8 @@ description = "Tiny CLI for merging PDF files."
 readme = "README.md"
 requires-python = ">=3.10"
 
+[project.optional-dependencies]
+dev = ["pytest"]
+
 [project.scripts]
 pdfmerger = "main:main"
-
