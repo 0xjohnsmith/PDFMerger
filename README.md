@@ -15,3 +15,15 @@ one combined file.
 
 Nothing here assumes heavy workloads or production usage. This is just a
 personal helper.
+
+## Usage
+
+Once installed in a virtualenv you can run:
+
+```bash
+pdfmerger input1.pdf input2.pdf -o merged.pdf
+```
+
+At the moment the tool only writes a small text placeholder that lists the
+source files. That is enough for my personal use case where I mostly care
+about the order and a single file to archive.
